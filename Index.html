@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রম্পট প্যাক স্টোর</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: 250px;
+            text-align: left;
+        }
+        .card h2 {
+            font-size: 20px;
+            margin-top: 0;
+            color: #0056b3;
+        }
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #28a745;
+        }
+        .description {
+            color: #666;
+            font-size: 14px;
+        }
+        .buy-btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+        .buy-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>আমার প্রিমিয়াম প্রম্পট প্যাক</h1>
+    <p>আপনার কাজের গতি বাড়াতে সেরা এআই (AI) প্রম্পটগুলো সংগ্রহ করুন।</p>
+
+    <div class="container">
+        <div class="card">
+            <h2>মার্কেটিং প্রম্পট প্যাক</h2>
+            <p class="description">ডিজিটাল মার্কেটিং এবং এসইও (SEO) এর জন্য ১০০টি কার্যকরী প্রম্পট।</p>
+            <p class="price">৳ ৫০০</p>
+            <button class="buy-btn" onclick="buyPrompt('মার্কেটিং প্রম্পট প্যাক')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>কন্টেন্ট রাইটিং প্যাক</h2>
+            <p class="description">ব্লগ ও সোশ্যাল মিডিয়া পোস্ট লেখার জন্য সেরা ৫০টি প্রম্পট।</p>
+            <p class="price">৳ ৩০০</p>
+            <button class="buy-btn" onclick="buyPrompt('কন্টেন্ট রাইটিং প্যাক')">Buy Now</button>
+        </div>
+    </div>
+
+    <script>
+        // এই ফাংশনটি 'Buy Now' বাটনে ক্লিক করলে কাজ করবে
+        function buyPrompt(packName) {
+            alert("আপনি '" + packName + "' কেনার জন্য নির্বাচন করেছেন! পেমেন্ট গেটওয়ে খুব শিগগিরই যুক্ত করা হবে।");
+        }
+    </script>
+
+</body>
+</html>
